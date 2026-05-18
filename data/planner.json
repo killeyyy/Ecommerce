@@ -1,0 +1,37 @@
+[
+  {
+    "date": "2026-05-19",
+    "focus": "Fix basics fast",
+    "blocks": ["REF/RREF drills", "Systems of equations", "Ax=b and span", "20 practice questions", "Mistake review"]
+  },
+  {
+    "date": "2026-05-20",
+    "focus": "Matrices and determinants",
+    "blocks": ["Matrix operations", "Inverses", "Determinants", "Invertibility links", "Timed practice"]
+  },
+  {
+    "date": "2026-05-21",
+    "focus": "Eigen and diagonalization",
+    "blocks": ["Eigenvalue method", "Eigenvector method", "Diagonalization steps", "Exam traps", "Mixed LA practice"]
+  },
+  {
+    "date": "2026-05-22",
+    "focus": "LP and simplex",
+    "blocks": ["LP setup", "Graphical method", "Simplex table", "Ratio test", "Simplex practice"]
+  },
+  {
+    "date": "2026-05-23",
+    "focus": "Transportation, assignment, duality",
+    "blocks": ["Transportation balancing", "Initial solution", "Assignment zeros", "Duality basics", "Mock test 1"]
+  },
+  {
+    "date": "2026-05-24",
+    "focus": "Weak topic repair",
+    "blocks": ["Retry wrong questions", "Formula sheet recall", "Mock test 2", "Review mistakes", "Final weak list"]
+  },
+  {
+    "date": "2026-05-25",
+    "focus": "Exam day revision",
+    "blocks": ["Formula scan", "RREF steps", "Simplex steps", "Eigen steps", "Do not learn new heavy topics"]
+  }
+]
